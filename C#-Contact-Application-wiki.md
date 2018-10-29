@@ -3,12 +3,14 @@
 ## APPLICATION STEPS:
 
 1. Run ([https://github.com/coledixon/Csharp_contacts_application/tree/master/ContactApp_db/schema](schema scripts)) in SSMS
-### SCHEMA ORDER:
+--------------------
+SCHEMA ORDER:
 * schema_tables.sql
 * schema_views.sql
 * schema_triggers.sql
 * schema_procs.sql
 * schema_user.sql
+---------------------
 
 2. Download repo to local machine
 3. Open .sln in VS
