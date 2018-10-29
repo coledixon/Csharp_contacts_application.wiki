@@ -2,7 +2,7 @@
 
 ## APPLICATION STEPS:
 
-1. Run ([https://github.com/coledixon/Csharp_contacts_application/tree/master/ContactApp_db/schema](schema scripts)) in SSMS
+1. Run [https://github.com/coledixon/Csharp_contacts_application/tree/master/ContactApp_db/schema](schema scripts) in SSMS
 --------------------
 SCHEMA ORDER:
 * schema_tables.sql
