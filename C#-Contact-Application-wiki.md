@@ -16,11 +16,11 @@ SCHEMA ORDER:
 3. Open .sln in VS
 4. Configure data connection to db_contacts (_set Connection String in App.config_)
 ---------------------
-* Set a local server connection in VS to you SSMS instance
+* Set a local server connection in VS to your SSMS instance
 * Right-click the database connection in VS Server Explorer
 * Navigate to 'Properties'
 * Ctrl+V the 'Connection String'
-* Add to the App.config in wrapped in the appropriate <connectionStrings> tags
+* Add to the App.config wrapped in the appropriate <connectionStrings> tags
 
 ![App.config](https://github.com/coledixon/Csharp_contacts_application/blob/master/ContactApp_app/wiki%20images/connectionString.PNG)
 
