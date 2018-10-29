@@ -16,6 +16,7 @@ SCHEMA ORDER:
 3. Open .sln in VS
 4. Configure data connection to db_contacts (_set Connection String in App.config_)
 ---------------------
+DATA CONNECTION:
 * Set a local server connection in VS to your SSMS instance
 * Right-click the database connection in VS Server Explorer
 * Navigate to 'Properties'
