@@ -1,4 +1,4 @@
-![Application](https://github.com/coledixon/Csharp_contacts_application/blob/master/ContactApp_app/Capture.PNG)
+![Application](https://github.com/coledixon/Csharp_contacts_application/blob/master/ContactApp_app/wiki%20images/application.PNG)
 
 ## APPLICATION STEPS:
 
@@ -15,5 +15,15 @@ SCHEMA ORDER:
 2. Download [repo](https://github.com/coledixon/Csharp_contacts_application.git) to local machine
 3. Open .sln in VS
 4. Configure data connection to db_contacts (_set Connection String in App.config_)
-5. Build / Run
+---------------------
+* Set a local server connection in VS to you SSMS instance
+* Right-click the database connection in VS Server Explorer
+* Navigate to 'Properties'
+* Ctrl+V the 'Connection String'
+* Add to the App.config in wrapped in the appropriate <connectionStrings> tags
+
+![App.config](https://github.com/coledixon/Csharp_contacts_application/blob/master/ContactApp_app/wiki%20images/connectionString.PNG)
+
+---------------------
+5. Build / Run in VS.
 
