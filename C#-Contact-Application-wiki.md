@@ -12,7 +12,7 @@ SCHEMA ORDER:
 * schema_user.sql
 ---------------------
 
-2. Download repo to local machine
+2. Download [repo](https://github.com/coledixon/Csharp_contacts_application.git) to local machine
 3. Open .sln in VS
 4. Configure data connection to db_contacts (_set Connection String in App.config_)
 5. Build / Run
